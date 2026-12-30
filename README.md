@@ -60,7 +60,6 @@ Clustering: HDBSCAN, NumPy
 Data Processing: Pandas
 Frontend: Leaflet.js
 
-✅ Polished Version (Copy-Paste Ready)
 ## 📡 API
 
 ### POST `/geofence`
@@ -87,8 +86,9 @@ View:
 
 
 ▶️ Run Locally
-pip install -r requirements.txt
-uvicorn main:app --reload
+pip install fastapi uvicorn pydantic sqlalchemy pymysql numpy pandas shapely pyproj alphashape hdbscan
+export DB_URI="mysql+pymysql://USER:PASSWORD@HOST:3306/DATABASE"
+uvicorn frontmap2:app --reload
 
 Open in browser:
 
